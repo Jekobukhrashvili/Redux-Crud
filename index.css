@@ -1,0 +1,14 @@
+body {
+  margin: 0;
+  font-family: sans-serif;
+}
+
+.app.light {
+  background: #f9f9f9;
+  color: #111;
+}
+
+.app.dark {
+  background: #111;
+  color: #f9f9f9;
+}
